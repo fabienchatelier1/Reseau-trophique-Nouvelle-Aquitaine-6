@@ -1,0 +1,53 @@
+{
+  "type": "network",
+  "version": "1.0",
+  "data": "data.json",
+  "logo": {
+    "file": "",
+    "link": "",
+    "text": "Fabien Chatelier - ARB NA"
+  },
+  "text": {
+    "more": "Ce graphe représente le réseau trophique des espèces faune et flore de Nouvelle-Aquitaine. Les noeuds representent les espèces de Nouvelle-Aquitaine. Les liens représentent les relations reliant les espèces entre elles. La couleur des noeuds représente la classe de modularité de l\u0027espèce. La taille des noeuds représente la mesure \"bridging centrality\". La couleur des liens représentent le type de relations. La légende et la méthodologie est disponible ici : \"\"",
+    "intro": "Graphe du réseau trophique des espèces faune et flore de Nouvelle-Aquitaine",
+    "title": "Graphe du réseau trophique des espèces faune et flore de Nouvelle-Aquitaine"
+  },
+  "legend": {
+    "edgeLabel": "Relations espèce faune ou flore de Nouvelle-Aquitaine",
+    "colorLabel": "Voir légende",
+    "nodeLabel": "Espèce faune ou flore de Nouvelle-Aquitaine"
+  },
+  "features": {
+    "search": true,
+    "groupSelectorAttribute": "Betweenness Centrality",
+    "hoverBehavior": "default"
+  },
+  "informationPanel": {
+    "groupByEdgeDirection": true,
+    "imageAttribute": false
+  },
+  "sigma": {
+    "drawingProperties": {
+      "defaultEdgeType": "straight",
+      "defaultHoverLabelBGColor": "#002147",
+      "defaultLabelBGColor": "#ddd",
+      "activeFontStyle": "bold",
+      "defaultLabelColor": "#000",
+      "labelThreshold": 10,
+      "defaultLabelHoverColor": "#fff",
+      "fontStyle": "bold",
+      "hoverFontStyle": "bold",
+      "defaultLabelSize": 14
+    },
+    "graphProperties": {
+      "maxEdgeSize": 4.0,
+      "minEdgeSize": 4.0,
+      "minNodeSize": 1,
+      "maxNodeSize": 4
+    },
+    "mouseProperties": {
+      "maxRatio": 20,
+      "minRatio": 0.75
+    }
+  }
+}
